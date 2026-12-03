@@ -1,0 +1,45 @@
+// Appended to web.assets_web_dark, after dark_variables.scss has flipped the palette.
+//
+// Almost nothing is needed here: the tokens in theme.scss are derived from the SCSS
+// variables, so they follow the dark palette on their own. What is left is the
+// handful of values that cannot be derived - shadows, which are a literal rgba, and
+// the two surfaces the launcher lifts above the page.
+
+:root {
+    // a light-mode shadow is invisible on a dark background; dark mode separates
+    // surfaces with a deeper shadow and a lighter border instead
+    --ghx-shadow-sm: 0 1px 2px rgba(0, 0, 0, .4);
+    --ghx-shadow: 0 2px 6px rgba(0, 0, 0, .5), 0 1px 2px rgba(0, 0, 0, .4);
+    --ghx-shadow-pop: 0 14px 36px rgba(0, 0, 0, .55), 0 2px 8px rgba(0, 0, 0, .4);
+
+    // badge text lightens on dark: the darkened colours used on light would sink
+    // into the tinted background
+    --ghx-badge-success: #{lighten($o-success, 22%)};
+    --ghx-badge-info: #{lighten($o-info, 25%)};
+    --ghx-badge-warning: #{lighten($o-warning, 22%)};
+    --ghx-badge-danger: #{lighten($o-danger, 22%)};
+
+    // links take the lighter teal of the dark palette
+    --ghx-theme-link: #{$o-main-link-color};
+    --ghx-action-rgb: #{red($o-action)}, #{green($o-action)}, #{blue($o-action)};
+}
+
+.ghx-launcher {
+    // the dot grid has to lighten against a dark surface, not darken
+    --ghx-launcher-dot: #{rgba(#ffffff, .07)};
+    --ghx-launcher-veil: rgba(27, 30, 39, .62);
+
+    .ghx-launcher-search {
+        border-color: #{$o-gray-400};
+    }
+
+    .ghx-app:hover .ghx-app-icon {
+        box-shadow: 0 6px 16px rgba(0, 0, 0, .5);
+    }
+
+    // app icons are drawn for a light plate: their darkest blues and plums sink into the dark
+    // surface, so the plate is lifted a little above it
+    .ghx-app-icon:not(.ghx-app-icon-font):not(.ghx-app-icon-empty) {
+        background-color: #{mix(#ffffff, $o-gray-100, 14%)};
+    }
+}

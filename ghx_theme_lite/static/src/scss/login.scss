@@ -1,0 +1,157 @@
+// The login page, in web.assets_frontend.
+//
+// Nobody is signed in yet, so there is no user preference to read: the page follows
+// the light or dark setting of the device instead. The colours are written out
+// rather than taken from the backend palette, because this bundle is compiled
+// without it.
+
+$ghx-login-plum: #714b67;
+$ghx-login-teal: #017e84;
+
+body.o_ghx_login {
+    --ghx-login-canvas: #f4f5f8;
+    --ghx-login-card: #ffffff;
+    --ghx-login-text: #1f242c;
+    --ghx-login-muted: #6b7480;
+    --ghx-login-border: #dfe3e9;
+    --ghx-login-input: #ffffff;
+
+    min-height: 100vh;
+    background-color: var(--ghx-login-canvas) !important;
+    color: var(--ghx-login-text);
+
+    // the company picture when one is set, otherwise two faint glows of the brand
+    // colours on the canvas
+    .o_ghx_login_bg {
+        position: fixed;
+        inset: 0;
+        z-index: 0;
+        background-color: var(--ghx-login-canvas);
+        background-image:
+            radial-gradient(circle at 15% 20%, rgba($ghx-login-plum, .14), transparent 45%),
+            radial-gradient(circle at 85% 80%, rgba($ghx-login-teal, .12), transparent 45%);
+        background-size: cover;
+        background-position: center;
+    }
+
+    .container:has(> .o_ghx_login_bg) {
+        position: relative;
+        display: flex;
+        min-height: 100vh;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .o_database_list {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 380px !important;
+        border: 1px solid var(--ghx-login-border) !important;
+        border-radius: 18px !important;
+        overflow: hidden;
+        background-color: var(--ghx-login-card) !important;
+        box-shadow: 0 24px 60px rgba(16, 24, 40, .14), 0 4px 12px rgba(16, 24, 40, .06);
+
+        // Odoo paints the card body near-white on its own; the card carries the
+        // colour here, light or dark
+        > .card-body {
+            padding: 2.25rem 2rem 1.75rem;
+            background-color: transparent !important;
+        }
+
+        .border-top,
+        .border-bottom {
+            border-color: var(--ghx-login-border) !important;
+        }
+
+        label,
+        .form-label {
+            font-weight: 500;
+            color: var(--ghx-login-text);
+        }
+
+        .form-control {
+            border: 1px solid var(--ghx-login-border);
+            border-radius: 10px;
+            padding: .6rem .8rem;
+            background-color: var(--ghx-login-input);
+            color: var(--ghx-login-text);
+
+            &::placeholder {
+                color: var(--ghx-login-muted);
+            }
+
+            &:focus {
+                border-color: $ghx-login-teal;
+                box-shadow: 0 0 0 3px rgba($ghx-login-teal, .15);
+            }
+        }
+
+        .btn-primary {
+            border: 0;
+            border-radius: 10px;
+            padding: .65rem 1rem;
+            background-color: $ghx-login-plum !important;
+            font-weight: 600;
+
+            &:hover,
+            &:focus {
+                background-color: darken($ghx-login-plum, 6%) !important;
+            }
+        }
+
+        a:not(.btn) {
+            color: $ghx-login-teal;
+        }
+
+        // "Use a Passkey" and the other secondary sign-in choices
+        .list-group-item,
+        .input-group-text,
+        .btn-light,
+        .o_show_password {
+            border-color: var(--ghx-login-border) !important;
+            background-color: var(--ghx-login-input) !important;
+            color: var(--ghx-login-text) !important;
+        }
+
+        .small,
+        .text-muted {
+            color: var(--ghx-login-muted) !important;
+        }
+    }
+
+    // a picture behind the card: the card needs to stand off it a little more
+    .o_ghx_login_bg[style] {
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background-color: rgba(15, 18, 25, .25);
+        }
+    }
+
+    @media (prefers-color-scheme: dark) {
+        --ghx-login-canvas: #1b1e27;
+        --ghx-login-card: #232733;
+        --ghx-login-text: #eef1f6;
+        --ghx-login-muted: #98a1b2;
+        --ghx-login-border: #333949;
+        --ghx-login-input: #1b1e27;
+        color-scheme: dark;
+
+        .o_ghx_login_bg {
+            background-image:
+                radial-gradient(circle at 15% 20%, rgba($ghx-login-plum, .3), transparent 45%),
+                radial-gradient(circle at 85% 80%, rgba($ghx-login-teal, .22), transparent 45%);
+        }
+
+        .o_database_list {
+            box-shadow: 0 24px 60px rgba(0, 0, 0, .5);
+
+            a:not(.btn) {
+                color: #3fb7bd;
+            }
+        }
+    }
+}

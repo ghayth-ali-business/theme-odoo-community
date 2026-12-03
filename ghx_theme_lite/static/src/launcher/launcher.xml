@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+    <!-- a name with the part that matched the search in bold -->
+    <t t-name="ghx_theme_lite.Highlighted">
+        <t t-foreach="parts" t-as="part" t-key="part_index">
+            <b t-if="part.hit" class="ghx-hit" t-out="part.text"/>
+            <t t-else="" t-out="part.text"/>
+        </t>
+    </t>
+
+    <t t-name="ghx_theme_lite.AppLauncher">
+        <div class="ghx-launcher o_action" t-att-class="{ 'ghx-has-bg': this.backgroundStyle }"
+             t-att-style="this.backgroundStyle">
+          <div class="ghx-launcher-inner">
+            <div class="ghx-launcher-head">
+                <div class="ghx-launcher-search" t-att-class="{'ghx-visible': this.query()}">
+                    <i class="oi oi-fw ghx-launcher-icon" data-icon="search"/>
+                    <input type="text" t-ref="this.searchRef"
+                           placeholder="Search apps and menus…"
+                           t-model="this.query"
+                           t-on-keydown="(ev) => this.onSearchKeydown(ev)"/>
+                    <button t-if="this.query()" class="ghx-launcher-clear"
+                            t-on-click="() => this.query.set('')">
+                        <i class="oi oi-fw" data-icon="close"/>
+                    </button>
+                </div>
+            </div>
+
+            <div class="ghx-launcher-body">
+                <!-- no heading over the plain app grid: the grid is self-evident,
+                     and a label only earns its place once results are filtered -->
+                <div t-if="this.query()" class="ghx-launcher-section">
+                    <span>Results</span>
+                    <span t-if="this.creatable().size" class="ghx-launcher-hint">
+                        <kbd>Shift</kbd> + <kbd>Enter</kbd> creates a new record
+                    </span>
+                </div>
+
+                <div t-if="!this.results.length" class="ghx-launcher-empty">
+                    <i class="oi ghx-launcher-icon" data-icon="search"/>
+                    <p t-out="this.emptyMessage"/>
+                </div>
+
+                <div class="ghx-launcher-grid" t-att-class="{'ghx-searching': this.query()}" t-ref="this.gridRef">
+                    <t t-foreach="this.results" t-as="entry" t-key="entry.app.id">
+                        <div class="ghx-app-wrap" t-att-data-app-key="this.appKey(entry.app)">
+                            <a class="ghx-app" t-att-href="this.menuHref(entry.app)" draggable="false"
+                               t-att-class="{'ghx-active': entry.index === this.activeIndex}"
+                               t-on-click="(ev) => this.onLinkClick(ev, () => this.openApp(entry.app))">
+                                <t t-set="icon" t-value="entry.app.webIconData ? null : this.fontIcon(entry.app)"/>
+                                <img t-if="entry.app.webIconData" class="ghx-app-icon"
+                                     t-att-src="entry.app.webIconData" t-att-alt="entry.app.name"
+                                     draggable="false"/>
+                                <span t-elif="icon" class="ghx-app-icon ghx-app-icon-font" t-att-style="icon.style">
+                                    <i t-att-class="icon.className"/>
+                                </span>
+                                <span t-else="" class="ghx-app-icon ghx-app-icon-empty">
+                                    <t t-out="entry.app.name.slice(0, 1)"/>
+                                </span>
+                                <span class="ghx-app-name">
+                                    <t t-call="ghx_theme_lite.Highlighted" parts="entry.nameParts"/>
+                                </span>
+                            </a>
+
+                            <!-- menu items that matched, so a search finds what is
+                                 inside an app and not only the app itself -->
+                            <div t-if="entry.items.length" class="ghx-app-items">
+                                <div t-foreach="entry.items" t-as="item" t-key="item.id" class="ghx-app-item-row">
+                                    <a class="ghx-app-item" t-att-title="item.path" draggable="false"
+                                       t-att-href="this.menuHref(this.menuService.getMenu(item.id))"
+                                       t-att-class="{'ghx-active': item.index === this.activeIndex}"
+                                       t-on-click="(ev) => this.onLinkClick(ev, () => this.openMenu(item.id))">
+                                        <i class="oi ghx-launcher-caret" data-icon="chevron_forward"/>
+                                        <span class="ghx-app-item-text">
+                                            <span><t t-call="ghx_theme_lite.Highlighted" parts="item.nameParts"/></span>
+                                            <small t-if="item.parent" class="ghx-app-item-parent" t-out="item.parent"/>
+                                        </span>
+                                    </a>
+                                    <button t-if="this.creatable().has(item.id)" type="button" class="ghx-app-item-new"
+                                            t-att-class="{'ghx-active': this.wantsCreate and item.index === this.activeIndex}"
+                                            title="Create a new record" t-on-click="() => this.createFrom(item.id)">
+                                        <i class="oi" data-icon="add"/>New
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </div>
+
+            </div>
+          </div>
+        </div>
+    </t>
+
+</templates>
