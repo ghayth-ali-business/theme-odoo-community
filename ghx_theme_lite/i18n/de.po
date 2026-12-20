@@ -1,0 +1,527 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* ghx_theme_lite
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 17.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-08 13:10+0000\n"
+"PO-Revision-Date: 2026-12-08 13:10+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: ghx_theme_lite
+#. odoo-python
+#: code:addons/ghx_theme_lite/models/res_company.py:0
+#, python-format
+msgid ""
+"%(field)s: \"%(value)s\" is not a colour. Use the colour picker or a value "
+"such as #714b67."
+msgstr ""
+"%(field)s: „%(value)s“ ist keine Farbe. Verwenden Sie die Farbauswahl oder "
+"einen Wert wie #714b67."
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_users__om_sidebar_type
+msgid "A column of app icons down the left side of the screen."
+msgstr "Eine Spalte mit App-Symbolen am linken Bildschirmrand."
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "A picture behind the app launcher and on the login page"
+msgstr "Ein Bild hinter dem App-Launcher und auf der Anmeldeseite"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Active app"
+msgstr "Aktive App"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_users__om_app_order
+msgid "App order"
+msgstr "App-Reihenfolge"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/apps_sidebar.xml:0
+#: model:ir.actions.client,name:ghx_theme_lite.action_app_launcher
+#, python-format
+msgid "Apps"
+msgstr "Apps"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_users__om_sidebar_type
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Apps sidebar"
+msgstr "App-Seitenleiste"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.xml:0
+#, python-format
+msgid "Auto refresh"
+msgstr "Automatisch aktualisieren"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_favicon
+msgid "Backend Favicon"
+msgstr "Backend-Favicon"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Background"
+msgstr "Hintergrund"
+
+#. module: ghx_theme_lite
+#: model:ir.model,name:ghx_theme_lite.model_base
+msgid "Base"
+msgstr "Basis"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_color_brand
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_color_brand
+msgid "Brand colour"
+msgstr "Markenfarbe"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/list_tools.xml:0
+#, python-format
+msgid "Collapse all groups"
+msgstr "Alle Gruppen zuklappen"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_users__om_color_scheme
+msgid "Colour scheme"
+msgstr "Farbschema"
+
+#. module: ghx_theme_lite
+#: model:ir.model,name:ghx_theme_lite.model_res_company
+msgid "Companies"
+msgstr "Unternehmen"
+
+#. module: ghx_theme_lite
+#: model:ir.model,name:ghx_theme_lite.model_res_config_settings
+msgid "Config Settings"
+msgstr "Konfigurationseinstellungen"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Danger"
+msgstr "Gefahr"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_color_danger
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_color_danger
+msgid "Danger colour"
+msgstr "Gefahrenfarbe"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields.selection,name:ghx_theme_lite.selection__res_users__om_color_scheme__dark
+msgid "Dark"
+msgstr "Dunkel"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/color_scheme_menu.js:0
+#, python-format
+msgid "Dark mode"
+msgstr "Dunkelmodus"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_users__om_color_scheme
+msgid ""
+"Dark renders the backend on dark surfaces; System follows the light or dark "
+"setting of the device. It applies to this user only."
+msgstr ""
+"Dunkel zeigt das Backend auf dunklen Flächen; System folgt der hellen oder "
+"dunklen Einstellung des Geräts. Gilt nur für diesen Benutzer."
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_users__om_dialog_size
+msgid "Dialog size"
+msgstr "Dialoggröße"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/chatter_options.xml:0
+#, python-format
+msgid "Drag to resize, double-click to reset"
+msgstr "Ziehen zum Ändern der Größe, Doppelklick zum Zurücksetzen"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/list_tools.xml:0
+#, python-format
+msgid "Edit in place"
+msgstr "Direkt bearbeiten"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.js:0
+#, python-format
+msgid "Every %s minutes"
+msgstr "Alle %s Minuten"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.js:0
+#, python-format
+msgid "Every %s seconds"
+msgstr "Alle %s Sekunden"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.js:0
+#, python-format
+msgid "Every minute"
+msgstr "Jede Minute"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/list_tools.xml:0
+#, python-format
+msgid "Expand all groups"
+msgstr "Alle Gruppen aufklappen"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_favicon
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Favicon"
+msgstr "Favicon"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/dialog_size.xml:0
+#: code:addons/ghx_theme_lite/static/src/theme/dialog_size.xml:0
+#: model:ir.model.fields.selection,name:ghx_theme_lite.selection__res_users__om_dialog_size__full
+#, python-format
+msgid "Full screen"
+msgstr "Vollbild"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Go back to the theme's own colours for this company?"
+msgstr "Für dieses Unternehmen zu den Farben des Themes zurückkehren?"
+
+#. module: ghx_theme_lite
+#: model:ir.model,name:ghx_theme_lite.model_ir_http
+msgid "HTTP Routing"
+msgstr "HTTP-Routing"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields.selection,name:ghx_theme_lite.selection__res_users__om_sidebar_type__none
+msgid "Hidden"
+msgstr "Ausgeblendet"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/chatter_options.xml:0
+#, python-format
+msgid "Hide field changes"
+msgstr "Feldänderungen ausblenden"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/apps_sidebar.xml:0
+#: code:addons/ghx_theme_lite/static/src/theme/apps_sidebar.xml:0
+#, python-format
+msgid "Home"
+msgstr "Start"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_users__action_id
+msgid "Home Action"
+msgstr "Startaktion"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/navbar_patch.xml:0
+#, python-format
+msgid "Home Menu"
+msgstr "Startmenü"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_home_background
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_home_background
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Home screen background"
+msgstr "Hintergrund des Startbildschirms"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields.selection,name:ghx_theme_lite.selection__res_users__om_sidebar_type__icons
+msgid "Icons"
+msgstr "Symbole"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields.selection,name:ghx_theme_lite.selection__res_users__om_sidebar_type__large
+msgid "Icons and names"
+msgstr "Symbole und Namen"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_users__action_id
+msgid ""
+"If specified, this action will be opened at log on for this user, in "
+"addition to the standard menu."
+msgstr ""
+"Falls angegeben, wird diese Aktion bei der Anmeldung dieses Benutzers "
+"zusätzlich zum Standardmenü geöffnet."
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Info"
+msgstr "Info"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_color_info
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_color_info
+msgid "Info colour"
+msgstr "Info-Farbe"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid ""
+"Leave a colour empty to keep the theme's own. Dark mode uses a lighter shade"
+" of each one, and the text on coloured buttons turns dark or light to stay "
+"readable."
+msgstr ""
+"Lassen Sie eine Farbe leer, um die des Themes zu behalten. Der Dunkelmodus "
+"verwendet jeweils einen helleren Ton, und der Text auf farbigen "
+"Schaltflächen wird dunkel oder hell, damit er lesbar bleibt."
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields.selection,name:ghx_theme_lite.selection__res_users__om_color_scheme__light
+msgid "Light"
+msgstr "Hell"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_company__om_color_primary
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_config_settings__om_color_primary
+msgid "Links, actions, focus lines and switches. Empty: the theme's teal."
+msgstr ""
+"Links, Aktionen, Fokuslinien und Schalter. Leer: das Petrol des Themes."
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_company__om_color_brand
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_config_settings__om_color_brand
+msgid ""
+"Main buttons, the selected row and highlights. Empty: the theme's plum."
+msgstr ""
+"Hauptschaltflächen, die ausgewählte Zeile und Hervorhebungen. Leer: das "
+"Pflaume des Themes."
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_config_settings__om_no_quick_create
+msgid ""
+"Many2one fields no longer offer to create a record straight from the typed "
+"name. Create and edit stays available."
+msgstr ""
+"Many2one-Felder bieten nicht mehr an, einen Datensatz direkt aus dem "
+"eingegebenen Namen zu erstellen. „Erstellen und bearbeiten“ bleibt "
+"verfügbar."
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid ""
+"Many2one fields stop creating a record straight from the typed name, so a "
+"typo cannot add a new customer or product. Create and edit stays available."
+msgstr ""
+"Many2one-Felder erstellen keinen Datensatz mehr direkt aus dem eingegebenen "
+"Namen, sodass ein Tippfehler keinen neuen Kunden oder kein neues Produkt "
+"anlegen kann. „Erstellen und bearbeiten“ bleibt verfügbar."
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/launcher/launcher.js:0
+#, python-format
+msgid "No app or menu matches “%s”"
+msgstr "Keine App und kein Menü passt zu „%s“"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_no_quick_create
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "No quick create"
+msgstr "Keine Schnellerstellung"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/quick_create.js:0
+#, python-format
+msgid "No records"
+msgstr "Keine Datensätze"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields.selection,name:ghx_theme_lite.selection__res_users__om_dialog_size__normal
+msgid "Normal"
+msgstr "Normal"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.js:0
+#, python-format
+msgid "Off"
+msgstr "Aus"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_color_primary
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_color_primary
+msgid "Primary colour"
+msgstr "Primärfarbe"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.js:0
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.xml:0
+#, python-format
+msgid "Refresh"
+msgstr "Aktualisieren"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.js:0
+#, python-format
+msgid "Refresh (double-click for auto refresh)"
+msgstr "Aktualisieren (Doppelklick für automatische Aktualisierung)"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/refresh_button.js:0
+#, python-format
+msgid "Refresh - auto refresh: %s (double-click to change)"
+msgstr "Aktualisieren - automatisch: %s (Doppelklick zum Ändern)"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Reset Colours"
+msgstr "Farben zurücksetzen"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/launcher/launcher.xml:0
+#, python-format
+msgid "Results"
+msgstr "Ergebnisse"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/launcher/launcher.xml:0
+#, python-format
+msgid "Search apps and menus…"
+msgstr "Apps und Menüs durchsuchen…"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_company__om_home_background
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_config_settings__om_home_background
+msgid "Shown behind the app launcher and on the login page."
+msgstr "Wird hinter dem App-Launcher und auf der Anmeldeseite angezeigt."
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_sidebar_active
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_sidebar_active
+msgid "Sidebar active app"
+msgstr "Aktive App in der Seitenleiste"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_sidebar_bg
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_sidebar_bg
+msgid "Sidebar background"
+msgstr "Hintergrund der Seitenleiste"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_sidebar_text
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_sidebar_text
+msgid "Sidebar text"
+msgstr "Text der Seitenleiste"
+
+#. module: ghx_theme_lite
+#. odoo-javascript
+#: code:addons/ghx_theme_lite/static/src/theme/list_tools.xml:0
+#, python-format
+msgid "Stop editing in place"
+msgstr "Direktes Bearbeiten beenden"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Success"
+msgstr "Erfolg"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_color_success
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_color_success
+msgid "Success colour"
+msgstr "Erfolgsfarbe"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields.selection,name:ghx_theme_lite.selection__res_users__om_color_scheme__system
+msgid "System"
+msgstr "System"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Text"
+msgstr "Text"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_users__om_app_order
+msgid "The apps on the home screen, in the order this user dragged them into."
+msgstr ""
+"Die Apps auf dem Startbildschirm in der Reihenfolge, in die dieser Benutzer "
+"sie gezogen hat."
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_users__om_dialog_size
+msgid ""
+"The size pop-up windows open in. Each one can still be resized from its "
+"header."
+msgstr ""
+"Die Größe, in der sich Pop-up-Fenster öffnen. Jedes kann weiterhin über "
+"seine Kopfzeile in der Größe geändert werden."
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "The small icon in the browser tab"
+msgstr "Das kleine Symbol im Browser-Tab"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_company__om_favicon
+#: model:ir.model.fields,help:ghx_theme_lite.field_res_config_settings__om_favicon
+msgid "The small icon in the browser tab."
+msgstr "Das kleine Symbol im Browser-Tab."
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.view_users_form_simple_modif
+msgid "Theme"
+msgstr "Theme"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Theme colours"
+msgstr "Theme-Farben"
+
+#. module: ghx_theme_lite
+#: model:ir.model,name:ghx_theme_lite.model_res_users
+msgid "User"
+msgstr "Benutzer"
+
+#. module: ghx_theme_lite
+#: model_terms:ir.ui.view,arch_db:ghx_theme_lite.res_config_settings_view_form
+msgid "Warning"
+msgstr "Warnung"
+
+#. module: ghx_theme_lite
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_company__om_color_warning
+#: model:ir.model.fields,field_description:ghx_theme_lite.field_res_config_settings__om_color_warning
+msgid "Warning colour"
+msgstr "Warnfarbe"
+
+#. module: ghx_theme_lite
+#: model:ir.model,name:ghx_theme_lite.model_ir_websocket
+msgid "websocket message handling"
+msgstr "Websocket-Nachrichtbearbeitung"

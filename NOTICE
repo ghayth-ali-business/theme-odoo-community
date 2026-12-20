@@ -1,0 +1,15 @@
+GHX Theme 17
+
+Maintained by HEXolution DX
+
+Original repository metadata and separately identified GHX work:
+Copyright (c) 2026 HEXolution DX.
+See LICENSE for the MIT terms applicable to original GHX repository material.
+
+The Odoo add-ons declare LGPL-3 in their manifests. They derive from Odoo
+Mates om_theme_lite 17.0.1.0.2 (om_theme_lite, om_chatter_position).
+The add-ons are distributed under the LGPL-3 terms in licenses/LGPL-3.txt,
+subject to the notices in their source files. HEXolution DX maintains the
+GHX namespace, integration changes and branding. Upstream contributors
+retain their original credits. No upstream endorsement is implied.
+See ATTRIBUTION.md for provenance.
