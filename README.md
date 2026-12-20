@@ -1,28 +1,31 @@
-# Odoo Community theme
+# GHX Theme for Odoo 20 Community
 
-The HEXolution DX backend theme for Odoo Community, published by [HEXolution DX](https://hex-solution.com/). One branch line per Odoo version, 16 to 20.
+GHX Theme adds an app launcher, a sidebar, a themed login page, light and dark color schemes, and user-selectable chatter placement. It includes integration with the Odoo 20 web client and its navigation and list behavior.
 
-## Modules
+## Requirements and installation
 
-| Module | What it does |
-|---|---|
-| `ghx_theme_lite` | HEXolution Backend Theme: the plum and teal look, a home page that lists every app, a real dark mode (Light, Dark or System per user), a matching login page, an apps sidebar, a clearer chatter, full screen dialogs, a refresh button and remembered list column widths |
-| `ghx_chatter_position` | Each user chooses where the chatter sits on a form: automatic, below the form or beside it. Required by `ghx_theme_lite` |
+Use Odoo 20.0 Community with its standard **web**, **mail** and **base_setup** addons. Add this checkout's root to the server's addons path. Restart Odoo, update the Apps list and install **HEXolution Backend Theme** (`ghx_theme_lite`). It installs **HEXolution Chatter Position** (`ghx_chatter_position`) automatically.
 
-Both modules are licensed under LGPL-3 (see each module's `LICENSE` and `NOTICE`). `ghx_theme_lite` is adapted from `om_theme_lite` by Odoo Mates.
+To use only the chatter preference, install `ghx_chatter_position` directly.
 
-## Branches
+## Configuration
 
-| Role | Pattern | Example |
-|---|---|---|
-| Live | `Production/<major>.0` | `Production/20.0` |
-| Staging | `Staging/<major>.0-stg` | `Staging/20.0-stg` |
-| Integration | `Integration/<major>.0-int` | `Integration/20.0-int` |
-| Task | `Development/<major>.0-<task>` | `Development/20.0-ghx-theme` |
-| Saved live version | `Release/<major>-v<version>` | created before each promotion to Production |
+Open My Preferences to select a color scheme, sidebar and chatter placement. System color mode follows the browser's color preference. Company settings allow an administrator to set a background and favicon.
 
-Versions 16.0 to 20.0 each have Production, Integration, Staging and `Development/<major>.0-initialize-repo`. Flow: Development, then Integration, then Staging (tested on the server), then Production. The default branch is `Production/20.0`.
+## Upgrading
 
-## Installing
+Back up the database and filestore and test the upgrade on a copy. Use the branch for the same Odoo major version. Stop the Odoo service while the upgrade runs and execute:
 
-Clone the branch for your Odoo version, add the repo folder to Odoo's add-ons path, restart Odoo, update the apps list and install `ghx_theme_lite` (it installs `ghx_chatter_position` with it).
+```sh
+odoo-bin -c <config> -d <database> -u ghx_chatter_position,ghx_theme_lite --stop-after-init
+```
+
+Restart the service after the command succeeds. Reopen the web client and check the launcher, chatter and color preference. A major-version migration needs a separate Odoo database migration. Switching branches does not migrate a database.
+
+## Limitations
+
+This theme targets the Community web client. Custom Odoo backend themes or addons that replace the same web templates may require compatibility changes.
+
+## Licensing and support
+
+The add-ons are distributed under LGPL-3 (see [licenses/LGPL-3.txt](licenses/LGPL-3.txt)). The [MIT notice](LICENSE) covers original GHX repository material. See [NOTICE](NOTICE) and [ATTRIBUTION.md](ATTRIBUTION.md) for upstream credits. HEXolution DX maintains the adaptation. For support and private security reports, email support@hex-solution.com. Include the Odoo version, addon version and reproduction steps. Remove credentials and customer data.
